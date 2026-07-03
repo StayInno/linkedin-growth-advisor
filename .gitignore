@@ -1,0 +1,6 @@
+# Skill workspace artifacts
+*-workspace/
+*.skill
+__pycache__/
+*.pyc
+.DS_Store
